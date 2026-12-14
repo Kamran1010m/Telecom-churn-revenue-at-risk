@@ -30,6 +30,8 @@ A telecom operator loses about 1 in 6 customers a year. Management wants to know
 
 **Recommendation in one line:** treat a customer complaint as a commercial event, not just a service ticket. Route complainers into a fast-resolution + retention workflow, and pilot the offer with a control group before scaling.
 
+📄 **[Read the 4-page CFO briefing (PDF)](reports/cfo_briefing.pdf)**: decision requested, business case, pilot KPIs and confidence levels.
+
 ## 3. Data
 
 | | |
@@ -52,6 +54,7 @@ A telecom operator loses about 1 in 6 customers a year. Management wants to know
 | Statistical testing | IBM SPSS Statistics 26 (syntax) | [`spss/01_statistical_tests.sps`](spss/01_statistical_tests.sps), [output PDF](spss/01_statistical_tests_output.pdf) |
 | Retention business case | Excel (Inputs / Model / Sensitivity) | [`excel/retention_break_even.xlsx`](excel/retention_break_even.xlsx) |
 | Dashboard | Power BI (DAX, what-if parameters) | [`dashboards/telecom_churn_dashboard.pbix`](dashboards/telecom_churn_dashboard.pbix) |
+| Management report | CFO briefing (4 pages) | [`reports/cfo_briefing.pdf`](reports/cfo_briefing.pdf) |
 
 Every headline number was **reconciled across tools**: 2,850 customers, 446 churners and 15.65% churn match in Python, SQL, SPSS and Power BI; the Power BI what-if result matches the Excel model.
 
@@ -191,6 +194,7 @@ Three pages in Power BI ([`.pbix`](dashboards/telecom_churn_dashboard.pbix)):
 │   └── 01_statistical_tests_output.pdf
 ├── excel/retention_break_even.xlsx         # Inputs / Model / Sensitivity
 ├── dashboards/telecom_churn_dashboard.pbix # Power BI, 3 pages
+├── reports/cfo_briefing.pdf                # 4-page management briefing
 └── images/                                 # dashboard screenshots
 ```
 
